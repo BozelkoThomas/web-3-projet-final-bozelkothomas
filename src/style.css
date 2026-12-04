@@ -3,7 +3,7 @@
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
-  themes: emerald --default, synthwave --prefersdark;
+  themes: light --default, black --prefersdark;
 }
 
 @theme {
