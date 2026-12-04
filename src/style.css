@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "@fontsource/galindo";
+@import "lucide-static/font/lucide.css";
+
+@plugin "daisyui" {
+  themes: emerald --default, synthwave --prefersdark;
+}
+
+@theme {
+  --font-sans: "galindo", sans-serif;
+}
