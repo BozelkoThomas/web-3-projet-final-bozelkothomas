@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr" data-theme="nord">
+
+<head>
+  <!-- Métadonnées et feuille de style -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/style.css">
+  <title>Contact - Crimes sous pression</title>
+</head>
+
+<body>
+
+  <!-- En-tête et barre de navigation -->
+  <header>
+    <div class="navbar bg-base-300 shadow-sm px-4 fixed top-0 z-50">
+
+      <!-- Menu déroulant sur téléphone -->
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="h-8 w-8 lucide lucide-menu preview-icon">
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
+          </div>
+          <ul tabindex="-1"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow gap-2">
+            <li><a class=" text-xl">Accueil</a></li>
+            <li><a class="text-xl">Jeu</a></li>
+            <li><a class="link-primary text-xl">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Nom du site -->
+        <a class="btn btn-ghost text-xl">Crimes sous pression</a>
+      </div>
+
+      <!-- Navigation sur ordinateur -->
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 text-xl">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html">Jeu</a></li>
+          <li><a class="link-primary" href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contrôle du thème -->
+      <div class="navbar-end gap-4">
+        <label class="swap swap-rotate h-10 w-10 place-items-center">
+          <!-- Case à cocher pour le thème -->
+          <input id="theme" type="checkbox" class="theme-controller" value="night" />
+
+          <!-- Icône du soleil -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-off h-8 w-8 lucide lucide-sun preview-icon">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+
+          <!-- Icône de la lune -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-on h-8 w-8 lucide lucide-moon preview-icon">
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+          </svg>
+        </label>
+
+        <!-- Contrôle de l'audio -->
+        <label class="swap h-10 w-10 place-items-center">
+
+          <!-- Case à cocher pour le son -->
+          <input id="btn-audio" type="checkbox" />
+
+          <!-- Icône du son activé -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-on h-8 w-8 lucide lucide-volume-2 preview-icon">
+            <path
+              d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
+            <path d="M16 9a5 5 0 0 1 0 6" />
+            <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+          </svg>
+
+          <!-- Icône du son coupé -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-off h-8 w-8 lucide lucide-volume-x preview-icon">
+            <path
+              d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z" />
+            <path d="m16.5 14.5 5-5" />
+            <path d="m16.5 9.5 5 5" />
+          </svg>
+
+          <!-- Audio -->
+          <audio id="audio" src="./src/assets/audio/city-ambiance.mp3" loop></audio>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="bg-base-200 min-h-screen">
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <footer class="footer footer-horizontal footer-center bg-base-300 text-base-content rounded p-10">
+      <nav class="grid grid-flow-col gap-6">
+        <a class="link link-hover text-xl" href="https://github.com/BozelkoThomas/projet-final_interactivite-ludique"
+          target="_blank">Page GitHub</a>
+      </nav>
+
+      <!-- Crédits -->
+      <aside>
+        <p>Projet étudiant réalisé par Thomas Bozelko.<br>
+          Techniques d'intégration multimédia, Collège Montmorency.<br>
+          Non affilié aux titulaires des droits.</p>
+      </aside>
+    </footer>
+  </footer>
+
+  <!-- JavaScript -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
