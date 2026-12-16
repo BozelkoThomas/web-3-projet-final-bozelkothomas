@@ -9,11 +9,11 @@
   <title>Jeu - Crimes sous pression</title>
 </head>
 
-<body>
+<body class="min-h-screen">
 
   <!-- En-tête et barre de navigation -->
   <header>
-    <div class="navbar bg-base-300 shadow-sm px-4 fixed top-0 z-50">
+    <div class="navbar bg-base-300 shadow-sm px-4 fixed top-0 z-50 min-w-0">
 
       <!-- Menu déroulant sur téléphone -->
       <div class="navbar-start">
@@ -21,22 +21,22 @@
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-              class="h-8 w-8 lucide lucide-menu preview-icon">
+              class="h-6 w-6 sm:h-8 sm:w-8 lucide lucide-menu preview-icon">
               <path d="M4 5h16" />
               <path d="M4 12h16" />
               <path d="M4 19h16" />
             </svg>
           </div>
           <ul tabindex="-1"
-            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow gap-2">
-            <li><a class="text-xl">Accueil</a></li>
-            <li><a class="link-primary text-xl">Jeu</a></li>
-            <li><a class="text-xl">Contact</a></li>
+            class="menu menu-sm dropdown-content bg-base-300 rounded-box z-1 mt-3 w-52 p-2 shadow gap-2">
+            <li><a class="text-xl" href="./index.html">Accueil</a></li>
+            <li><a class="link-primary text-xl" href="./jeu.html">Jeu</a></li>
+            <li><a class="text-xl" href="./contact.html">Contact</a></li>
           </ul>
         </div>
 
         <!-- Nom du site -->
-        <a class="btn btn-ghost text-xl">Crimes sous pression</a>
+        <a class="btn btn-ghost text-md sm:text-xl">Crimes sous pression</a>
       </div>
 
       <!-- Navigation sur ordinateur -->
@@ -49,8 +49,8 @@
       </div>
 
       <!-- Contrôle du thème -->
-      <div class="navbar-end gap-4">
-        <label class="swap swap-rotate h-10 w-10 place-items-center">
+      <div class="navbar-end gap-2 sm:gap-4">
+        <label class="swap swap-rotate h-8 w-8 sm:h-10 sm:w-10 place-items-center">
 
           <!-- Case à cocher pour le thème -->
           <input id="theme" type="checkbox" class="theme-controller" value="night" />
@@ -58,7 +58,7 @@
           <!-- Icône du soleil -->
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="swap-off h-8 w-8 lucide lucide-sun preview-icon">
+            class="swap-off h-6 w-6 sm:h-8 sm:w-8 lucide lucide-sun preview-icon">
             <circle cx="12" cy="12" r="4" />
             <path d="M12 2v2" />
             <path d="M12 20v2" />
@@ -73,14 +73,14 @@
           <!-- Icône de la lune -->
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="swap-on h-8 w-8 lucide lucide-moon preview-icon">
+            class="swap-on h-6 w-6 sm:h-8 sm:w-8 lucide lucide-moon preview-icon">
             <path
               d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
           </svg>
         </label>
 
         <!-- Contrôle de l'audio -->
-        <label class="swap h-10 w-10 place-items-center">
+        <label class="swap h-8 w-8 sm:h-10 sm:w-10 place-items-center">
 
           <!-- Case à cocher pour le son -->
           <input id="btn-audio" type="checkbox" />
@@ -88,7 +88,7 @@
           <!-- Icône du son activé -->
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="swap-on h-8 w-8 lucide lucide-volume-2 preview-icon">
+            class="swap-on h-6 w-6 sm:h-8 sm:w-8 lucide lucide-volume-2 preview-icon">
             <path
               d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
             <path d="M16 9a5 5 0 0 1 0 6" />
@@ -98,7 +98,7 @@
           <!-- Icône du son coupé -->
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="swap-off h-8 w-8 lucide lucide-volume-x preview-icon">
+            class="swap-off h-6 w-6 sm:h-8 sm:w-8 lucide lucide-volume-x preview-icon">
             <path
               d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z" />
             <path d="m16.5 14.5 5-5" />
@@ -113,19 +113,83 @@
   </header>
 
   <!-- Contenu principal -->
-  <main class="bg-base-200 min-h-screen pb-16 pt-32">
-    <div class="card card-side bg-base-100 shadow-sm">
-      <figure>
-        <img src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp" alt="Movie" />
-      </figure>
-      <div class="card-body">
-        <h2 class="card-title">New movie is released!</h2>
-        <p>Click the button to watch on Jetflix app.</p>
-        <div class="card-actions justify-end">
-          <button class="btn btn-primary">Watch</button>
+  <main>
+    <div class="hero min-h-screen" style="background-image: url(./src/assets/images/scene_nuit.webp);">
+      <div class="hero-overlay"></div>
+      <div class="hero-content text-neutral-content text-center px-8">
+        <div class="pt-20">
+          <h1 class="mb-5 text-4xl sm:text-6xl font-bold">Mise en situation</h1>
+          <p class="mb-5 max-w-3xl text-base sm:text-lg">
+            Tu es pris par surprise par un appel inattendu. À l'autre bout du fil, une personne anonyme te rappelle que
+            tu as une dette envers elle. Tu lui dois la modique somme de 1 000 $ et l'échéance tombe avant minuit. Tu
+            n'as pas l'argent, et si tu n'es pas en mesure de payer, c'est ta famille qui paiera le prix.
+            <br><br>
+            Dehors, dans les rues de la ville, plusieurs dealers n'attendent que quelqu'un les approche. Aujourd'hui,
+            c'est toi qui devras accepter ces différents jobs douteux et commettre des crimes pour ramasser l'argent
+            nécessaire. Fais bien attention à ne pas te faire prendre.
+          </p>
         </div>
       </div>
     </div>
+
+    <section class="flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-100">
+      <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
+        <li>
+          <div class="timeline-middle">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                clip-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="timeline-start mb-10 md:text-end">
+            <time class="font-mono italic">13h00</time>
+            <div class="text-lg font-black">Niveau 1</div>
+            Tu te promènes dans le grand parc de la ville en plein après-midi. Tu croises un premier dealer qui te
+            propose
+            un premier contrat simple pour commencer à rembourser ta dette. Tu dois voler trois personnes innocentes
+            dans le parc sans attirer l'attention.
+          </div>
+          <hr />
+        </li>
+        <li>
+          <hr />
+          <div class="timeline-middle">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                clip-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="timeline-end md:mb-10">
+            <time class="font-mono italic">18h00</time>
+            <div class="text-lg font-black">Niveau 2</div>
+            En début de soirée, tu t'enfonces dans les ruelles de la ville pendant que le soleil se couche, là où tu
+            rencontres un deuxième dealer. Cette fois, les tâches sont un peu plus complexes. Tu dois réussir à
+            distraire certaines personnes pour leur voler de plus gros montants.
+          </div>
+          <hr />
+        </li>
+        <li>
+          <hr />
+          <div class="timeline-middle">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
+                clip-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="timeline-start mb-10 md:text-end">
+            <time class="font-mono italic">23h00</time>
+            <div class="text-lg font-black">Niveau 3</div>
+            Minuit approche et la pression est à son comble. Tu te retrouves complice pour le braquage d'une banque. Ton
+            collègue est en situation délicate. Tu n'as d'autre choix que de l'abandonner pour fuir avec les derniers
+            billets.
+          </div>
+        </li>
+      </ul>
+    </section>
+
   </main>
 
   <!-- Pied de page -->
