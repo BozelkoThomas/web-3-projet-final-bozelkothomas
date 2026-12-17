@@ -115,93 +115,35 @@
   <!-- Contenu principal -->
   <main>
 
-    <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+    <section class="min-h-screen flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
 
-  <label class="floating-label">
-    <span>Courriel</span>
-    <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
-  </label>
+      <h2 class="text-3xl sm:text-5xl font-bold">Me contacter</h2>
 
-  <label class="floating-label">
-    <span>Sujet</span>
-    <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
-  </label>
+      <form id="formulaire-contact" class="flex w-full max-w-xl flex-col gap-4">
+        <label class="floating-label">
+          <span>Nom</span>
+          <input id="nom" type="text" name="nom" placeholder="Nom" class="input w-full" required>
+        </label>
 
-  <label class="floating-label">
-    <span>Message</span>
-    <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
-  </label>
+        <label class="floating-label">
+          <span>Courriel</span>
+          <input id="courriel" type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+        </label>
 
-  <button type="submit" class="btn btn-primary">Envoyer</button>
+        <label class="floating-label">
+          <span>Sujet</span>
+          <input id="sujet" type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+        </label>
 
-  <div id="retour-envoi" role="alert"></div>
-    </form>
-    
-    <section class="flex flex-col justify-center items-center gap-8 sm:gap-16 pt-24 sm:pt-32 pb-8 sm:pb-16 bg-base-200">
-      <h2 class="text-3xl sm:text-5xl font-bold">Informations</h2>
+        <label class="floating-label">
+          <span>Message</span>
+          <textarea id="message" name="message" placeholder="Message" class="textarea w-full" required></textarea>
+        </label>
 
-      <!-- Conteneur 1 -->
-      <div class="flex gap-8 sm:gap-16 flex-wrap justify-center items-center px-6">
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+        <div id="retour-envoi" role="alert"></div>
+      </form>
 
-        <!-- Carte informative -->
-        <div class="stats bg-base-100 border-base-300 border">
-          <div class="stat">
-            <div class="stat-title">Date de sortie</div>
-            <div class="stat-value text-base sm:text-3xl"><span></span> Décembre 2026</div>
-          </div>
-          <div class="stat">
-            <div class="stat-title">Plateforme</div>
-            <div class="stat-value text-base sm:text-3xl"><a class="link link-hover" href="https://itch.io"
-                target="_blank">itch.io</a></div>
-          </div>
-        </div>
-
-        <!-- Widget sur téléphone -->
-        <iframe class="sm:hidden" frameborder="0"
-          src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
-          width="208" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression by
-            BozelkoThomas</a></iframe>
-
-        <!-- Widget sur ordinateur -->
-        <iframe class="hidden sm:block" frameborder="0"
-          src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
-          width="552" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression by
-            BozelkoThomas</a></iframe>
-
-      </div>
-
-      <!-- Conteneur 2 -->
-      <div class="flex gap-8 sm:gap-16 flex-wrap justify-center items-center px-6">
-
-        <!-- Carte 1 -->
-        <div class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
-          <figure>
-            <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
-          </figure>
-          <div class="card-body">
-            <h2 class="card-title">Découvrez le jeu</h2>
-            <p>Plongez dans l'univers de Crimes sous pression et explorez la ville!</p>
-            <div class="card-actions justify-end">
-              <button class="btn btn-primary">Découvrir</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Carte 2 -->
-        <div class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
-          <figure>
-            <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
-          </figure>
-          <div class="card-body">
-            <h2 class="card-title">Donnez votre avis</h2>
-            <p>Vous avez des questions, commentaires ou propositions? Contactez-moi!</p>
-            <div class="card-actions justify-end">
-              <button class="btn btn-primary">Contacter</button>
-            </div>
-          </div>
-        </div>
-
-      </div>
     </section>
   </main>
 

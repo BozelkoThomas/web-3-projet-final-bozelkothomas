@@ -4,10 +4,10 @@ const formulaire = document.querySelector("#formulaire-contact")
 
 if (formulaire) {
   // Initialisation
-  emailjs.init({ publicKey: "VOTRE_PUBLIC_KEY" })
+  emailjs.init({ publicKey: "EiTDIya7N2GcjnJSk" })
 
-  const SERVICE_ID = "service_xxx"
-  const TEMPLATE_ID = "template_xxx"
+  const SERVICE_ID = "service_f0p6z5q"
+  const TEMPLATE_ID = "template_yr81519"
 
   const bouton = formulaire.querySelector("button[type='submit']")
   const retour = document.querySelector("#retour-envoi")
@@ -17,6 +17,7 @@ if (formulaire) {
     bouton.disabled = true // évite les envois en double
 
     const templateParams = {
+      name: formulaire.nom.value,
       mon_sujet: formulaire.sujet.value,     // <input name="sujet">
       mon_message: formulaire.message.value, // <textarea name="message">
       email: formulaire.courriel.value,      // <input name="courriel">
