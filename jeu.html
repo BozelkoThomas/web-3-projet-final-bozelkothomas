@@ -114,14 +114,15 @@
 
   <!-- Contenu principal -->
   <main>
-    <section class="animate">
+    <section class="fade-in-section text">
       <div class="hero min-h-screen" style="background-image: url(./src/assets/images/scene_nuit.webp);">
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center px-8">
           <div class="pt-20">
-            <h1 class="mb-5 text-4xl sm:text-6xl font-bold">Mise en situation</h1>
+            <h1 class="titre mb-5 text-4xl sm:text-6xl font-bold">Mise en situation</h1>
             <p class="mb-5 max-w-3xl text-base sm:text-lg">
-              Tu es pris par surprise par un appel inattendu. À l'autre bout du fil, une personne anonyme te rappelle que
+              Tu es pris par surprise par un appel inattendu. À l'autre bout du fil, une personne anonyme te rappelle
+              que
               tu as une dette envers elle. Tu lui dois la modique somme de 1 000 $ et l'échéance tombe avant minuit. Tu
               n'as pas l'argent, et si tu n'es pas en mesure de payer, c'est ta famille qui paiera le prix.
               <br><br>
@@ -134,20 +135,25 @@
       </div>
     </section>
 
-    <section class="animate flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
+    <section
+      class="fade-in-section flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
 
       <h2 class="text-3xl sm:text-5xl font-bold">Parcours</h2>
 
       <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical px-6">
-        <li>
-          <div class="timeline-middle">
+        <li id="timeline-1">
+          <div class="timeline-middle flex flex-col justify-center items-center">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
               <path fill-rule="evenodd"
                 d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
                 clip-rule="evenodd" />
             </svg>
+            <svg class="pt-2" xmlns="http://www.w3.org/2000/svg" width="5" height="250" viewBox="0 0 5 250"
+              fill="green">
+              <path id="ligne-1" d="M2.5 2.5V247.5" stroke-width="5" stroke-linecap="round" stroke="#00CF2D" />
+            </svg>
           </div>
-          <div class="timeline-start mb-10 md:text-end">
+          <div class="timeline-start m-0 mb-10 md:text-end">
             <time class="font-mono italic">13h00</time>
             <div class="text-lg font-black">Niveau 1</div>
             Tu te promènes dans le grand parc de la ville en plein après-midi. Tu croises un premier dealer qui te
@@ -155,15 +161,16 @@
             un premier contrat simple pour commencer à rembourser ta dette. Tu dois voler trois personnes innocentes
             dans le parc sans attirer l'attention.
           </div>
-          <hr />
         </li>
-        <li>
-          <hr />
-          <div class="timeline-middle">
+        <li id="timeline-2">
+          <div class="timeline-middle flex flex-col justify-center items-center">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
               <path fill-rule="evenodd"
                 d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
                 clip-rule="evenodd" />
+            </svg>
+            <svg class="pt-2" xmlns="http://www.w3.org/2000/svg" width="5" height="250" viewBox="0 0 5 250" fill="none">
+              <path id="ligne-2" d="M2.5 2.5V247.5" stroke-width="5" stroke-linecap="round" stroke="#00CF2D" />
             </svg>
           </div>
           <div class="timeline-end md:mb-10">
@@ -173,10 +180,8 @@
             rencontres un deuxième dealer. Cette fois, les tâches sont un peu plus complexes. Tu dois réussir à
             distraire certaines personnes pour leur voler de plus gros montants.
           </div>
-          <hr />
         </li>
         <li>
-          <hr />
           <div class="timeline-middle">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
               <path fill-rule="evenodd"
@@ -196,33 +201,34 @@
       </ul>
     </section>
 
-    <section class="animate flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-100">
+    <section id="galerie"
+      class="fade-in-section flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-100">
 
       <h2 class="text-3xl sm:text-5xl font-bold">Galerie d'images</h2>
 
-      <div id="galerie" class="grid grid-cols-2 sm:grid-cols-3 gap-4 px-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 px-6">
 
-        <a href="./public/captures/image-1-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <a id="image-1" href="./public/captures/image-1-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
           <img src="./src/assets/images/image-1-petit.webp" alt="Capture du jeu" loading="lazy" class="rounded-box">
         </a>
 
-        <a href="./public/captures/image-2-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <a id="image-2" href="./public/captures/image-2-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
           <img src="./src/assets/images/image-2-petit.webp" alt="Capture du jeu" loading="lazy" class="rounded-box">
         </a>
 
-        <a href="./public/captures/image-3-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <a id="image-3" href="./public/captures/image-3-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
           <img src="./src/assets/images/image-3-petit.webp" alt="Capture du jeu" loading="lazy" class="rounded-box">
         </a>
 
-        <a href="./public/captures/image-4-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <a id="image-4" href="./public/captures/image-4-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
           <img src="./src/assets/images/image-4-petit.webp" alt="Capture du jeu" loading="lazy" class="rounded-box">
         </a>
 
-        <a href="./public/captures/image-5-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <a id="image-5" href="./public/captures/image-5-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
           <img src="./src/assets/images/image-5-petit.webp" alt="Capture du jeu" loading="lazy" class="rounded-box">
         </a>
 
-        <a href="./public/captures/image-6-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
+        <a id="image-6" href="./public/captures/image-6-grand.webp" data-pswp-width="1920" data-pswp-height="1080">
           <img src="./src/assets/images/image-6-petit.webp" alt="Capture du jeu" loading="lazy" class="rounded-box">
         </a>
 
@@ -230,7 +236,8 @@
 
     </section>
 
-    <section class="animate flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
+    <section
+      class="fade-in-section flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
 
       <h2 class="text-3xl sm:text-5xl font-bold">Contrôles</h2>
 

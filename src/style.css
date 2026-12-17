@@ -3,7 +3,7 @@
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
-  themes: nord --default, night;
+  themes: winter --default, night;
 }
 
 @theme {

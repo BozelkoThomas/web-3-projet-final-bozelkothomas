@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="nord">
+<html lang="fr" data-theme="winter">
 
 <head>
   <!-- Métadonnées et feuille de style -->
@@ -116,12 +116,12 @@
   <main>
 
     <!-- Bannière principale -->
-    <section class="animate">
+    <section class="fade-in-section">
       <div class="hero min-h-screen" style="background-image: url(./src/assets/images/scene_jour.webp);">
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center px-8">
           <div class="pt-20">
-            <h1 class="mb-5 text-4xl sm:text-6xl font-bold">Crimes sous pression</h1>
+            <h1 class="titre mb-5 text-4xl sm:text-6xl font-bold">Crimes sous pression</h1>
             <p class="mb-5 text-lg">
               Remboursez votre dette avant qu'il ne soit trop tard...
             </p>
@@ -135,7 +135,8 @@
       </div>
     </section>
 
-    <section class="animate flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
+    <section id="infos"
+      class="fade-in-section flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
 
       <h2 class="text-3xl sm:text-5xl font-bold">Informations</h2>
 
@@ -143,7 +144,7 @@
       <div class="flex gap-8 sm:gap-16 flex-wrap justify-center items-center px-6">
 
         <!-- Carte informative -->
-        <div class="stats bg-base-100 border-base-300 border">
+        <div id="carte-1" class="stats bg-base-100 border-base-300 border">
           <div class="stat">
             <div class="stat-title">Date de sortie</div>
             <div class="stat-value text-base sm:text-3xl"><span></span> Décembre 2026</div>
@@ -155,17 +156,21 @@
           </div>
         </div>
 
-        <!-- Widget sur téléphone -->
-        <iframe class="sm:hidden" frameborder="0"
-          src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
-          width="208" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression by
-            BozelkoThomas</a></iframe>
+        <div id="carte-2" class="flex items-center">
+          <!-- Widget sur téléphone -->
+          <iframe class="sm:hidden" frameborder="0"
+            src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
+            width="208" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression
+              by
+              BozelkoThomas</a></iframe>
 
-        <!-- Widget sur ordinateur -->
-        <iframe class="hidden sm:block" frameborder="0"
-          src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
-          width="552" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression by
-            BozelkoThomas</a></iframe>
+          <!-- Widget sur ordinateur -->
+          <iframe id="carte-2" class="hidden sm:block" frameborder="0"
+            src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
+            width="552" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression
+              by
+              BozelkoThomas</a></iframe>
+        </div>
 
       </div>
 
@@ -173,9 +178,9 @@
       <div class="flex gap-8 sm:gap-16 flex-wrap justify-center items-center px-6">
 
         <!-- Carte 1 -->
-        <div class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
+        <div id="carte-3" class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
           <figure>
-            <img src="./src/assets/images/image-1-petit.webp" alt="Capture du jeu" />
+            <img src="./src/assets/images/image-2-petit.webp" alt="Capture du jeu" />
           </figure>
           <div class="card-body">
             <h2 class="card-title">Découvrez le jeu</h2>
@@ -187,9 +192,9 @@
         </div>
 
         <!-- Carte 2 -->
-        <div class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
+        <div id="carte-4" class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
           <figure>
-            <img src="./src/assets/images/image-3-petit.webp" alt="Capture du jeu" />
+            <img src="./src/assets/images/image-1-petit.webp" alt="Capture du jeu" />
           </figure>
           <div class="card-body">
             <h2 class="card-title">Donnez votre avis</h2>
