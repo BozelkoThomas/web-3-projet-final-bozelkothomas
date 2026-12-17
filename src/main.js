@@ -1,5 +1,6 @@
 import './style.css'
 import "./galerie.js"
+import "./contact.js"
 import { gsapAnimations } from './gsap.js'
 
 const interrupteur = document.querySelector("#theme")
