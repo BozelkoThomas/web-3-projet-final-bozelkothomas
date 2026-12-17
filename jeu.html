@@ -132,8 +132,11 @@
       </div>
     </div>
 
-    <section class="flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-100">
-      <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
+    <section class="flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
+
+      <h2 class="text-3xl sm:text-5xl font-bold">Parcours</h2>
+
+      <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical px-6">
         <li>
           <div class="timeline-middle">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
@@ -188,6 +191,34 @@
           </div>
         </li>
       </ul>
+    </section>
+
+    <section class="flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-100">
+
+      <h2 class="text-3xl sm:text-5xl font-bold">Galerie d'images</h2>
+
+      <div class="pswp-gallery pswp-gallery--single-column" id="gallery--getting-started">
+        <img src="./src/assets/images/scene_jour.webp" alt="Scène de jour" width="300" height="200"
+          data-pswp-height="2500" data-cropped="true" loading="lazy" />
+      </div>
+
+    </section>
+
+    <section class="flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
+
+      <h2 class="text-3xl sm:text-5xl font-bold">Contrôles</h2>
+
+      <div class="card bg-base-100 w-[90%] sm:w-120 shadow-sm">
+        <div class="card-body pb-2">
+          <h2 class="card-title text-2xl">Comment jouer?</h2>
+          <p class="text-lg my-4">Déplacement: <kbd class="kbd">WASD</kbd> / <kbd class="kbd">Flèches</kbd></p>
+          <hr>
+          <p class="text-lg my-4">Interactions: <kbd class="kbd">E</kbd></p>
+          <hr>
+          <p class="text-lg my-4">Interface: <kbd class="kbd">Clic droit</kbd></p>
+        </div>
+      </div>
+
     </section>
 
   </main>
